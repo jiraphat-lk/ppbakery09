@@ -1,0 +1,78 @@
+:root {
+    /* โทนน้ำตาลอ่อนอบอุ่น */
+    --primary: #D2A679;    /* น้ำตาลอ่อนคาราเมล */
+    --secondary: #F5E6D3;  /* ครีมเบจ */
+    --accent: #B68D5B;     /* น้ำตาลทองเข้ม */
+    --light: #FFF9F4;      /* ขาวอมเบจ */
+    --dark: #4B3832;       /* น้ำตาลเข้ม */
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* ลิงก์ */
+a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+a:hover {
+    color: var(--accent);
+}
+
+/* Navbar */
+.navbar-dark {
+    background-color: var(--primary) !important;
+}
+.navbar-dark .navbar-nav .nav-link.active {
+    color: var(--dark);
+    font-weight: 600;
+}
+
+/* Section Title */
+.section-title h2 {
+    color: var(--primary);
+    font-weight: 600;
+}
+.section-title h1 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+/* Utilities */
+.bg-primary { background-color: var(--primary) !important; }
+.text-primary { color: var(--primary) !important; }
+.text-accent { color: var(--accent) !important; }
+
+/* Footer */
+.footer {
+    background-color: var(--primary);
+    color: var(--secondary);
+    padding: 40px 0;
+}
+.footer a { color: var(--secondary); }
+.footer a:hover { color: var(--dark); }
+
+/* Back to Top Button */
+.back-to-top {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    display: none;
+    background: var(--primary);
+    color: #fff;
+    border-radius: 50%;
+    padding: 12px 16px;
+    z-index: 999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: background 0.3s ease;
+}
+.back-to-top:hover {
+    background: var(--accent);
+    color: #fff;
+}
